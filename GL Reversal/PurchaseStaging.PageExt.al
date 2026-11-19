@@ -1,14 +1,15 @@
-// pageextension 50100 "Staging Reversal Actions" extends "Purchase Line - Staging"
+// pageextension 50112 "Staging Cancel Status" extends "Purchase Line - Staging"
 // {
 //     layout
 //     {
 //         addlast(Group)
 //         {
-//             field(Reversed; Rec.Reversed)
+//             field(Cancel; Rec.Reversed)
 //             {
 //                 ApplicationArea = All;
+//                 Caption = 'Cancel';
 //                 Editable = false;
-//                 ToolTip = 'Specifies whether all matching G/L transactions were reversed for this selected line.';
+//                 ToolTip = 'Indicates whether the matching original G/L entries have been reversed.';
 //             }
 //         }
 //     }
@@ -17,13 +18,13 @@
 //     {
 //         addlast(Processing)
 //         {
-//             action(ReverseGLEntries)
+//             action(ReverseRelatedGLEntries)
 //             {
 //                 ApplicationArea = All;
-//                 Caption = 'Reverse G/L Transactions';
+//                 Caption = 'Reverse Related G/L Entries';
 //                 Image = ReverseRegister;
 //                 Scope = Repeater;
-//                 ToolTip = 'Reverse complete G/L transactions matching the selected document numbers.';
+//                 ToolTip = 'Reverses the complete G/L transactions matching the selected staging lines.';
 
 //                 trigger OnAction()
 //                 var
@@ -35,30 +36,19 @@
 //                     CurrPage.Update(false);
 //                 end;
 //             }
-//             action(ScheduleGLEntries)
+//             action(CheckGLReversalStatus)
 //             {
 //                 ApplicationArea = All;
-//                 Caption = 'Schedule G/L Reversal';
-//                 Image = Job;
-//                 Scope = Repeater;
-//                 ToolTip = 'Schedule reversal of complete G/L transactions matching the selected document numbers.';
+//                 Caption = 'Check G/L Reversal Status';
+//                 Image = Refresh;
+//                 ToolTip = 'Queues a check that marks Cancel for staging lines whose original G/L entries are already reversed.';
 
 //                 trigger OnAction()
 //                 var
-//                     SelectedLines: Record "Purchase Line - Staging";
-//                     Scheduler: Codeunit "Staging Reversal Scheduler";
+//                     StatusScheduler: Codeunit "Staging Cancel Scheduler";
 //                 begin
-//                     CurrPage.SetSelectionFilter(SelectedLines);
-//                     Scheduler.Schedule(SelectedLines);
+//                     StatusScheduler.Schedule();
 //                 end;
-//             }
-//             action(ReversalQueueLog)
-//             {
-//                 ApplicationArea = All;
-//                 Caption = 'Scheduled Reversal Results';
-//                 Image = Entries;
-//                 RunObject = page "Staging Reversal Queue Log";
-//                 ToolTip = 'View scheduled reversal results and errors.';
 //             }
 //         }
 //     }

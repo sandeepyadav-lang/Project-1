@@ -3,7 +3,7 @@ report 50102 "Exxel Delivery Note"
     ApplicationArea = All;
     Caption = 'Delivery Note';
     DefaultLayout = RDLC;
-    RDLCLayout = 'src/Layouts/DeliveryNote.rdl';
+    RDLCLayout = 'Exxcel Objects/Layouts/DeliveryNote.rdl';
     UsageCategory = ReportsAndAnalysis;
 
     dataset
@@ -13,6 +13,8 @@ report 50102 "Exxel Delivery Note"
             RequestFilterFields = "No.";
 
             column(CompanyPicture; CompanyInformation.Picture) { }
+            column(CompanySignature; CompanyInformation."Company Signature") { }
+            column(IsReleased; IsSalesOrderReleased()) { }
             column(CompanyName; CompanyInformation.Name) { }
             column(CompanyAddress; CompanyInformation.Address) { }
             column(CompanyAddress2; CompanyInformation."Address 2") { }
@@ -67,7 +69,19 @@ report 50102 "Exxel Delivery Note"
     begin
         if not CompanyInformation.Get() then
             Error(CompanyInformationNotFoundErr);
-        CompanyInformation.CalcFields(Picture);
+        CompanyInformation.CalcFields(Picture, "Company Signature");
+    end;
+
+    local procedure IsSalesOrderReleased(): Boolean
+    var
+        SalesHeader: Record "Sales Header";
+    begin
+        if "Sales Shipment Header"."Order No." = '' then
+            exit(false);
+        if not SalesHeader.Get(SalesHeader."Document Type"::Order, "Sales Shipment Header"."Order No.") then
+            exit(false);
+
+        exit(SalesHeader.Status = SalesHeader.Status::Released);
     end;
 
     local procedure GetShipmentLineComments(ShipmentLine: Record "Sales Shipment Line"): Text

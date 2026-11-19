@@ -114,7 +114,6 @@ table 50107 "RFQComparisionWorksheetHeader"
         {
             Caption = 'Contract Period (Years)';
             MinValue = 1;
-            MaxValue = 15;
             InitValue = 1;
         }
         field(50107; "Expected Delivery Date"; Date)
@@ -167,7 +166,7 @@ table 50107 "RFQComparisionWorksheetHeader"
         WorksheetLine.DeleteAll();
         ContractLine.SetRange("RFQ No.", "RFQ No.");
         ContractLine.SetRange("Option Code", "Option Code");
-        ContractLine.DeleteAll();
+        ContractLine.DeleteAll(true);
     end;
 
     procedure RecalculateLines()

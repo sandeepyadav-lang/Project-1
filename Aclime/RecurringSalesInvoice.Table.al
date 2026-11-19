@@ -40,7 +40,7 @@ table 50103 "Recurring Sales Invoice"
             Caption = 'Start Date';
             DataClassification = CustomerContent;
         }
-        field(7; "License Renewal Frequency"; Enum "Renewal Frequency")
+        field(7; "License Renewal Frequency"; DateFormula)
         {
             Caption = 'License Renewal Frequency';
             DataClassification = CustomerContent;
@@ -63,7 +63,7 @@ table 50103 "Recurring Sales Invoice"
             DataClassification = CustomerContent;
             Editable = false;
         }
-        field(11; "Renewal Frequency"; Enum "Renewal Frequency")
+        field(11; "Renewal Frequency"; DateFormula)
         {
             Caption = 'Renewal Frequency';
             DataClassification = CustomerContent;

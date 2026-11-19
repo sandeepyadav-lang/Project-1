@@ -1,0 +1,662 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompanyPicture">
+          <DataField>CompanyPicture</DataField>
+        </Field>
+        <Field Name="CompanyName">
+          <DataField>CompanyName</DataField>
+        </Field>
+        <Field Name="CompanyAddress">
+          <DataField>CompanyAddress</DataField>
+        </Field>
+        <Field Name="CompanyAddress2">
+          <DataField>CompanyAddress2</DataField>
+        </Field>
+        <Field Name="CompanyCity">
+          <DataField>CompanyCity</DataField>
+        </Field>
+        <Field Name="CompanyPostCode">
+          <DataField>CompanyPostCode</DataField>
+        </Field>
+        <Field Name="CompanyCountry">
+          <DataField>CompanyCountry</DataField>
+        </Field>
+        <Field Name="CompanyVATNo">
+          <DataField>CompanyVATNo</DataField>
+        </Field>
+        <Field Name="CompanyPhone">
+          <DataField>CompanyPhone</DataField>
+        </Field>
+        <Field Name="CompanyEmail">
+          <DataField>CompanyEmail</DataField>
+        </Field>
+        <Field Name="CompanyHomePage">
+          <DataField>CompanyHomePage</DataField>
+        </Field>
+        <Field Name="VendorNo">
+          <DataField>VendorNo</DataField>
+        </Field>
+        <Field Name="VendorName">
+          <DataField>VendorName</DataField>
+        </Field>
+        <Field Name="VendorName2">
+          <DataField>VendorName2</DataField>
+        </Field>
+        <Field Name="RegistrationNumber">
+          <DataField>RegistrationNumber</DataField>
+        </Field>
+        <Field Name="VATRegistrationNo">
+          <DataField>VATRegistrationNo</DataField>
+        </Field>
+        <Field Name="Address">
+          <DataField>Address</DataField>
+        </Field>
+        <Field Name="Address2">
+          <DataField>Address2</DataField>
+        </Field>
+        <Field Name="City">
+          <DataField>City</DataField>
+        </Field>
+        <Field Name="County">
+          <DataField>County</DataField>
+        </Field>
+        <Field Name="PostCode">
+          <DataField>PostCode</DataField>
+        </Field>
+        <Field Name="CountryRegionCode">
+          <DataField>CountryRegionCode</DataField>
+        </Field>
+        <Field Name="Contact">
+          <DataField>Contact</DataField>
+        </Field>
+        <Field Name="PhoneNo">
+          <DataField>PhoneNo</DataField>
+        </Field>
+        <Field Name="MobilePhoneNo">
+          <DataField>MobilePhoneNo</DataField>
+        </Field>
+        <Field Name="FaxNo">
+          <DataField>FaxNo</DataField>
+        </Field>
+        <Field Name="Email">
+          <DataField>Email</DataField>
+        </Field>
+        <Field Name="HomePage">
+          <DataField>HomePage</DataField>
+        </Field>
+        <Field Name="TaxAreaCode">
+          <DataField>TaxAreaCode</DataField>
+        </Field>
+        <Field Name="PaymentTermsCode">
+          <DataField>PaymentTermsCode</DataField>
+        </Field>
+        <Field Name="PaymentMethodCode">
+          <DataField>PaymentMethodCode</DataField>
+        </Field>
+        <Field Name="CurrencyCode">
+          <DataField>CurrencyCode</DataField>
+        </Field>
+        <Field Name="PreferredBankAccountCode">
+          <DataField>PreferredBankAccountCode</DataField>
+        </Field>
+        <Field Name="BankName">
+          <DataField>BankName</DataField>
+        </Field>
+        <Field Name="BankAddress">
+          <DataField>BankAddress</DataField>
+        </Field>
+        <Field Name="BankAccountNo">
+          <DataField>BankAccountNo</DataField>
+        </Field>
+        <Field Name="BankBranchNo">
+          <DataField>BankBranchNo</DataField>
+        </Field>
+        <Field Name="BankIBAN">
+          <DataField>BankIBAN</DataField>
+        </Field>
+        <Field Name="BankSWIFTCode">
+          <DataField>BankSWIFTCode</DataField>
+        </Field>
+        <Field Name="BankCurrencyCode">
+          <DataField>BankCurrencyCode</DataField>
+        </Field>
+        <Field Name="BankCountry">
+          <DataField>BankCountry</DataField>
+        </Field>
+        <Field Name="CompanyTypeText">
+          <DataField>CompanyTypeText</DataField>
+        </Field>
+        <Field Name="VBusinessActivity">
+          <DataField>VBusinessActivity</DataField>
+        </Field>
+        <Field Name="VIndustrySector">
+          <DataField>VIndustrySector</DataField>
+        </Field>
+        <Field Name="VCountryofRegistration">
+          <DataField>VCountryofRegistration</DataField>
+        </Field>
+        <Field Name="VDateofIncorporation">
+          <DataField>VDateofIncorporation</DataField>
+        </Field>
+        <Field Name="VTradeLicenseExpiryDate">
+          <DataField>VTradeLicenseExpiryDate</DataField>
+        </Field>
+        <Field Name="VICVCertificateNo">
+          <DataField>VICVCertificateNo</DataField>
+        </Field>
+        <Field Name="VICVCertificateExpiryDate">
+          <DataField>VICVCertificateExpiryDate</DataField>
+        </Field>
+        <Field Name="VVATRegistered">
+          <DataField>VVATRegistered</DataField>
+        </Field>
+        <Field Name="VNumberofEmployees">
+          <DataField>VNumberofEmployees</DataField>
+        </Field>
+        <Field Name="VNumberofBranches">
+          <DataField>VNumberofBranches</DataField>
+        </Field>
+        <Field Name="VCompanyRelationship">
+          <DataField>VCompanyRelationship</DataField>
+        </Field>
+        <Field Name="VYearsinBusiness">
+          <DataField>VYearsinBusiness</DataField>
+        </Field>
+        <Field Name="VTradingName">
+          <DataField>VTradingName</DataField>
+        </Field>
+        <Field Name="VTaxIdentificationNo">
+          <DataField>VTaxIdentificationNo</DataField>
+        </Field>
+        <Field Name="VPeppolID">
+          <DataField>VPeppolID</DataField>
+        </Field>
+        <Field Name="VHasPeppolID">
+          <DataField>VHasPeppolID</DataField>
+        </Field>
+        <Field Name="VBuildingOfficeNo">
+          <DataField>VBuildingOfficeNo</DataField>
+        </Field>
+        <Field Name="VStreetArea">
+          <DataField>VStreetArea</DataField>
+        </Field>
+        <Field Name="VContactDesignation">
+          <DataField>VContactDesignation</DataField>
+        </Field>
+        <Field Name="VContactEmail">
+          <DataField>VContactEmail</DataField>
+        </Field>
+        <Field Name="VContactNumber">
+          <DataField>VContactNumber</DataField>
+        </Field>
+        <Field Name="VSignatoryName">
+          <DataField>VSignatoryName</DataField>
+        </Field>
+        <Field Name="VSignatoryDesignation">
+          <DataField>VSignatoryDesignation</DataField>
+        </Field>
+        <Field Name="VSignatoryEmail">
+          <DataField>VSignatoryEmail</DataField>
+        </Field>
+        <Field Name="VSignatoryContactNo">
+          <DataField>VSignatoryContactNo</DataField>
+        </Field>
+        <Field Name="VVendorType">
+          <DataField>VVendorType</DataField>
+        </Field>
+        <Field Name="VProductsServicesOffered">
+          <DataField>VProductsServicesOffered</DataField>
+        </Field>
+        <Field Name="VMainProductCategories">
+          <DataField>VMainProductCategories</DataField>
+        </Field>
+        <Field Name="VBrandsRepresented">
+          <DataField>VBrandsRepresented</DataField>
+        </Field>
+        <Field Name="VAuthorizedDistributor">
+          <DataField>VAuthorizedDistributor</DataField>
+        </Field>
+        <Field Name="VGeographicalCoverage">
+          <DataField>VGeographicalCoverage</DataField>
+        </Field>
+        <Field Name="VKeyIndustriesServed">
+          <DataField>VKeyIndustriesServed</DataField>
+        </Field>
+        <Field Name="VMajorClientsProjects">
+          <DataField>VMajorClientsProjects</DataField>
+        </Field>
+        <Field Name="VYearsofExperience">
+          <DataField>VYearsofExperience</DataField>
+        </Field>
+        <Field Name="VAnnualSupplyCapacity">
+          <DataField>VAnnualSupplyCapacity</DataField>
+        </Field>
+        <Field Name="VCountryofOrigin">
+          <DataField>VCountryofOrigin</DataField>
+        </Field>
+        <Field Name="VDeliveryCapability">
+          <DataField>VDeliveryCapability</DataField>
+        </Field>
+        <Field Name="VAfterSalesSupport">
+          <DataField>VAfterSalesSupport</DataField>
+        </Field>
+        <Field Name="VWarrantyOffered">
+          <DataField>VWarrantyOffered</DataField>
+        </Field>
+        <Field Name="VStandardLeadTime">
+          <DataField>VStandardLeadTime</DataField>
+        </Field>
+        <Field Name="VAnnualTurnover">
+          <DataField>VAnnualTurnover</DataField>
+        </Field>
+        <Field Name="VFinancialYearEnding">
+          <DataField>VFinancialYearEnding</DataField>
+        </Field>
+        <Field Name="VCreditRatingAvailable">
+          <DataField>VCreditRatingAvailable</DataField>
+        </Field>
+        <Field Name="VCreditRatingDetails">
+          <DataField>VCreditRatingDetails</DataField>
+        </Field>
+        <Field Name="VBankReferenceAvailable">
+          <DataField>VBankReferenceAvailable</DataField>
+        </Field>
+        <Field Name="VQuotationValidity">
+          <DataField>VQuotationValidity</DataField>
+        </Field>
+        <Field Name="VMinimumOrderQuantity">
+          <DataField>VMinimumOrderQuantity</DataField>
+        </Field>
+        <Field Name="VDeliveryTerms">
+          <DataField>VDeliveryTerms</DataField>
+        </Field>
+        <Field Name="VReturnPolicy">
+          <DataField>VReturnPolicy</DataField>
+        </Field>
+        <Field Name="VAfterSalesServiceTerms">
+          <DataField>VAfterSalesServiceTerms</DataField>
+        </Field>
+        <Field Name="VLateDeliveryPenalty">
+          <DataField>VLateDeliveryPenalty</DataField>
+        </Field>
+        <Field Name="VAdditionalCommercialTerms">
+          <DataField>VAdditionalCommercialTerms</DataField>
+        </Field>
+        <Field Name="VCertificationDetails">
+          <DataField>VCertificationDetails</DataField>
+        </Field>
+        <Field Name="VComplianceConcernDetails">
+          <DataField>VComplianceConcernDetails</DataField>
+        </Field>
+        <Field Name="VDateReceived">
+          <DataField>VDateReceived</DataField>
+        </Field>
+        <Field Name="VVendorCategory">
+          <DataField>VVendorCategory</DataField>
+        </Field>
+        <Field Name="VProcurementReview">
+          <DataField>VProcurementReview</DataField>
+        </Field>
+        <Field Name="VTradeLicenseVerification">
+          <DataField>VTradeLicenseVerification</DataField>
+        </Field>
+        <Field Name="VTaxVerification">
+          <DataField>VTaxVerification</DataField>
+        </Field>
+        <Field Name="VBankingVerification">
+          <DataField>VBankingVerification</DataField>
+        </Field>
+        <Field Name="VComplianceReview">
+          <DataField>VComplianceReview</DataField>
+        </Field>
+        <Field Name="VQHSEReview">
+          <DataField>VQHSEReview</DataField>
+        </Field>
+        <Field Name="VFinancialReview">
+          <DataField>VFinancialReview</DataField>
+        </Field>
+        <Field Name="VRiskClassification">
+          <DataField>VRiskClassification</DataField>
+        </Field>
+        <Field Name="VRegistrationStatus">
+          <DataField>VRegistrationStatus</DataField>
+        </Field>
+        <Field Name="VInternalRemarks">
+          <DataField>VInternalRemarks</DataField>
+        </Field>
+        <Field Name="VApprovalDecision">
+          <DataField>VApprovalDecision</DataField>
+        </Field>
+        <Field Name="VApprovedBy">
+          <DataField>VApprovedBy</DataField>
+        </Field>
+        <Field Name="VApprovalDate">
+          <DataField>VApprovalDate</DataField>
+        </Field>
+        <Field Name="VOwner1Name">
+          <DataField>VOwner1Name</DataField>
+        </Field>
+        <Field Name="VOwner1Designation">
+          <DataField>VOwner1Designation</DataField>
+        </Field>
+        <Field Name="VOwner1Nationality">
+          <DataField>VOwner1Nationality</DataField>
+        </Field>
+        <Field Name="VOwner1ContactNo">
+          <DataField>VOwner1ContactNo</DataField>
+        </Field>
+        <Field Name="VOwner1Email">
+          <DataField>VOwner1Email</DataField>
+        </Field>
+        <Field Name="VOwner1SigningAuthority">
+          <DataField>VOwner1SigningAuthority</DataField>
+        </Field>
+        <Field Name="VOwner2Name">
+          <DataField>VOwner2Name</DataField>
+        </Field>
+        <Field Name="VOwner2Designation">
+          <DataField>VOwner2Designation</DataField>
+        </Field>
+        <Field Name="VOwner2Nationality">
+          <DataField>VOwner2Nationality</DataField>
+        </Field>
+        <Field Name="VOwner2ContactNo">
+          <DataField>VOwner2ContactNo</DataField>
+        </Field>
+        <Field Name="VOwner2Email">
+          <DataField>VOwner2Email</DataField>
+        </Field>
+        <Field Name="VOwner2SigningAuthority">
+          <DataField>VOwner2SigningAuthority</DataField>
+        </Field>
+        <Field Name="VOwner3Name">
+          <DataField>VOwner3Name</DataField>
+        </Field>
+        <Field Name="VOwner3Designation">
+          <DataField>VOwner3Designation</DataField>
+        </Field>
+        <Field Name="VOwner3Nationality">
+          <DataField>VOwner3Nationality</DataField>
+        </Field>
+        <Field Name="VOwner3ContactNo">
+          <DataField>VOwner3ContactNo</DataField>
+        </Field>
+        <Field Name="VOwner3Email">
+          <DataField>VOwner3Email</DataField>
+        </Field>
+        <Field Name="VOwner3SigningAuthority">
+          <DataField>VOwner3SigningAuthority</DataField>
+        </Field>
+        <Field Name="VRef1Company">
+          <DataField>VRef1Company</DataField>
+        </Field>
+        <Field Name="VRef1ContactPerson">
+          <DataField>VRef1ContactPerson</DataField>
+        </Field>
+        <Field Name="VRef1Designation">
+          <DataField>VRef1Designation</DataField>
+        </Field>
+        <Field Name="VRef1Email">
+          <DataField>VRef1Email</DataField>
+        </Field>
+        <Field Name="VRef1ContactNo">
+          <DataField>VRef1ContactNo</DataField>
+        </Field>
+        <Field Name="VRef1Relationship">
+          <DataField>VRef1Relationship</DataField>
+        </Field>
+        <Field Name="VRef2Company">
+          <DataField>VRef2Company</DataField>
+        </Field>
+        <Field Name="VRef2ContactPerson">
+          <DataField>VRef2ContactPerson</DataField>
+        </Field>
+        <Field Name="VRef2Designation">
+          <DataField>VRef2Designation</DataField>
+        </Field>
+        <Field Name="VRef2Email">
+          <DataField>VRef2Email</DataField>
+        </Field>
+        <Field Name="VRef2ContactNo">
+          <DataField>VRef2ContactNo</DataField>
+        </Field>
+        <Field Name="VRef2Relationship">
+          <DataField>VRef2Relationship</DataField>
+        </Field>
+        <Field Name="VRef3Company">
+          <DataField>VRef3Company</DataField>
+        </Field>
+        <Field Name="VRef3ContactPerson">
+          <DataField>VRef3ContactPerson</DataField>
+        </Field>
+        <Field Name="VRef3Designation">
+          <DataField>VRef3Designation</DataField>
+        </Field>
+        <Field Name="VRef3Email">
+          <DataField>VRef3Email</DataField>
+        </Field>
+        <Field Name="VRef3ContactNo">
+          <DataField>VRef3ContactNo</DataField>
+        </Field>
+        <Field Name="VRef3Relationship">
+          <DataField>VRef3Relationship</DataField>
+        </Field>
+        <Field Name="VCertISO9001">
+          <DataField>VCertISO9001</DataField>
+        </Field>
+        <Field Name="VCertISO9001Details">
+          <DataField>VCertISO9001Details</DataField>
+        </Field>
+        <Field Name="VCertISO14001">
+          <DataField>VCertISO14001</DataField>
+        </Field>
+        <Field Name="VCertISO14001Details">
+          <DataField>VCertISO14001Details</DataField>
+        </Field>
+        <Field Name="VCertISO45001">
+          <DataField>VCertISO45001</DataField>
+        </Field>
+        <Field Name="VCertISO45001Details">
+          <DataField>VCertISO45001Details</DataField>
+        </Field>
+        <Field Name="VCertISO27001">
+          <DataField>VCertISO27001</DataField>
+        </Field>
+        <Field Name="VCertISO27001Details">
+          <DataField>VCertISO27001Details</DataField>
+        </Field>
+        <Field Name="VCertOtherISO">
+          <DataField>VCertOtherISO</DataField>
+        </Field>
+        <Field Name="VCertOtherISODetails">
+          <DataField>VCertOtherISODetails</DataField>
+        </Field>
+        <Field Name="VCertHSPolicy">
+          <DataField>VCertHSPolicy</DataField>
+        </Field>
+        <Field Name="VCertHSPolicyDetails">
+          <DataField>VCertHSPolicyDetails</DataField>
+        </Field>
+        <Field Name="VCertEnvPolicy">
+          <DataField>VCertEnvPolicy</DataField>
+        </Field>
+        <Field Name="VCertEnvPolicyDetails">
+          <DataField>VCertEnvPolicyDetails</DataField>
+        </Field>
+        <Field Name="VCertQualityPolicy">
+          <DataField>VCertQualityPolicy</DataField>
+        </Field>
+        <Field Name="VCertQualityPolicyDetails">
+          <DataField>VCertQualityPolicyDetails</DataField>
+        </Field>
+        <Field Name="VCertRiskAssessment">
+          <DataField>VCertRiskAssessment</DataField>
+        </Field>
+        <Field Name="VCertRiskAssessmentDetails">
+          <DataField>VCertRiskAssessmentDetails</DataField>
+        </Field>
+        <Field Name="VCertHSEReporting">
+          <DataField>VCertHSEReporting</DataField>
+        </Field>
+        <Field Name="VCertHSEReportingDetails">
+          <DataField>VCertHSEReportingDetails</DataField>
+        </Field>
+        <Field Name="VCertProductTesting">
+          <DataField>VCertProductTesting</DataField>
+        </Field>
+        <Field Name="VCertProductTestingDetails">
+          <DataField>VCertProductTestingDetails</DataField>
+        </Field>
+        <Field Name="VCertProductWarranty">
+          <DataField>VCertProductWarranty</DataField>
+        </Field>
+        <Field Name="VCertProductWarrantyDetails">
+          <DataField>VCertProductWarrantyDetails</DataField>
+        </Field>
+        <Field Name="VDeclTradeLicence">
+          <DataField>VDeclTradeLicence</DataField>
+        </Field>
+        <Field Name="VDeclLocalLaws">
+          <DataField>VDeclLocalLaws</DataField>
+        </Field>
+        <Field Name="VDeclAntiBribery">
+          <DataField>VDeclAntiBribery</DataField>
+        </Field>
+        <Field Name="VDeclEthicalPractices">
+          <DataField>VDeclEthicalPractices</DataField>
+        </Field>
+        <Field Name="VDeclLabourRights">
+          <DataField>VDeclLabourRights</DataField>
+        </Field>
+        <Field Name="VDeclSanctions">
+          <DataField>VDeclSanctions</DataField>
+        </Field>
+        <Field Name="VDeclNoRestrictions">
+          <DataField>VDeclNoRestrictions</DataField>
+        </Field>
+        <Field Name="VDeclNoConflict">
+          <DataField>VDeclNoConflict</DataField>
+        </Field>
+        <Field Name="VDeclConfidentiality">
+          <DataField>VDeclConfidentiality</DataField>
+        </Field>
+        <Field Name="VDeclNotifyChanges">
+          <DataField>VDeclNotifyChanges</DataField>
+        </Field>
+        <Field Name="VDocTradeLicense">
+          <DataField>VDocTradeLicense</DataField>
+        </Field>
+        <Field Name="VDocVATCertificate">
+          <DataField>VDocVATCertificate</DataField>
+        </Field>
+        <Field Name="VDocICVCertificate">
+          <DataField>VDocICVCertificate</DataField>
+        </Field>
+        <Field Name="VDocCompanyProfile">
+          <DataField>VDocCompanyProfile</DataField>
+        </Field>
+        <Field Name="VDocSignatoryID">
+          <DataField>VDocSignatoryID</DataField>
+        </Field>
+        <Field Name="VDocSignatoryLetter">
+          <DataField>VDocSignatoryLetter</DataField>
+        </Field>
+        <Field Name="VDocBankLetter">
+          <DataField>VDocBankLetter</DataField>
+        </Field>
+        <Field Name="VDocISOCertificates">
+          <DataField>VDocISOCertificates</DataField>
+        </Field>
+        <Field Name="VDocQHSEPolicies">
+          <DataField>VDocQHSEPolicies</DataField>
+        </Field>
+        <Field Name="VDocCatalogue">
+          <DataField>VDocCatalogue</DataField>
+        </Field>
+        <Field Name="VDocAuthorization">
+          <DataField>VDocAuthorization</DataField>
+        </Field>
+        <Field Name="VDocInsurance">
+          <DataField>VDocInsurance</DataField>
+        </Field>
+        <Field Name="VDocClientReferences">
+          <DataField>VDocClientReferences</DataField>
+        </Field>
+        <Field Name="VDocOtherCertifications">
+          <DataField>VDocOtherCertifications</DataField>
+        </Field>
+        <Field Name="VBeneficiaryName">
+          <DataField>VBeneficiaryName</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

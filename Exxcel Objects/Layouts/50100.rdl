@@ -3407,9 +3407,6 @@ zvjNG5GQEC/B3x07tmLHTm1s386xpXkkPGeZjy+yHL2ffozWl6O3fdH99GO0vhy936t2jOhtW1uO3k8/
   <DataSets>
     <DataSet Name="DataSet_Result">
       <Fields>
-        <Field Name="CompanyPicture">
-          <DataField>CompanyPicture</DataField>
-        </Field>
         <Field Name="CompanyName">
           <DataField>CompanyName</DataField>
         </Field>
@@ -3566,9 +3563,6 @@ zvjNG5GQEC/B3x07tmLHTm1s386xpXkkPGeZjy+yHL2ffozWl6O3fdH99GO0vhy936t2jOhtW1uO3k8/
         <Field Name="UOM">
           <DataField>UOM</DataField>
         </Field>
-        <Field Name="VATProductPostingGroup">
-          <DataField>VATProductPostingGroup</DataField>
-        </Field>
         <Field Name="UnitPrice">
           <DataField>UnitPrice</DataField>
         </Field>
@@ -3598,6 +3592,9 @@ zvjNG5GQEC/B3x07tmLHTm1s386xpXkkPGeZjy+yHL2ffozWl6O3fdH99GO0vhy936t2jOhtW1uO3k8/
         </Field>
         <Field Name="VATPercentFormat">
           <DataField>VATPercentFormat</DataField>
+        </Field>
+        <Field Name="VATProductPostingGroup">
+          <DataField>VATProductPostingGroup</DataField>
         </Field>
       </Fields>
       <Query>

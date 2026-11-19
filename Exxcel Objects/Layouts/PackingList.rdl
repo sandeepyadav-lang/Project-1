@@ -11,7 +11,7 @@
       <am:Name>MSRB</am:Name>
       <am:Version>15.1.30001.02</am:Version>
     </am:UpdatedBy>
-    <am:LastModifiedTimestamp>2026-11-12T21:24:25.1706129Z</am:LastModifiedTimestamp>
+    <am:LastModifiedTimestamp>2026-11-16T20:58:56.8575164Z</am:LastModifiedTimestamp>
   </am:AuthoringMetadata>
   <AutoRefresh>0</AutoRefresh>
   <DataSources>
@@ -24,172 +24,6 @@
       <rd:DataSourceID>1e520326-d3d2-48ab-bf57-83c72557abe5</rd:DataSourceID>
     </DataSource>
   </DataSources>
-  <DataSets>
-    <DataSet Name="DataSet_Result">
-      <Query>
-        <DataSourceName>DataSource</DataSourceName>
-        <CommandText />
-      </Query>
-      <Fields>
-        <Field Name="CompanyPicture">
-          <DataField>CompanyPicture</DataField>
-        </Field>
-        <Field Name="CompanyName">
-          <DataField>CompanyName</DataField>
-        </Field>
-        <Field Name="CompanyAddress">
-          <DataField>CompanyAddress</DataField>
-        </Field>
-        <Field Name="CompanyAddress2">
-          <DataField>CompanyAddress2</DataField>
-        </Field>
-        <Field Name="CompanyCity">
-          <DataField>CompanyCity</DataField>
-        </Field>
-        <Field Name="CompanyPostCode">
-          <DataField>CompanyPostCode</DataField>
-        </Field>
-        <Field Name="CompanyCountry">
-          <DataField>CompanyCountry</DataField>
-        </Field>
-        <Field Name="CompanyVATNo">
-          <DataField>CompanyVATNo</DataField>
-        </Field>
-        <Field Name="CompanyPhone">
-          <DataField>CompanyPhone</DataField>
-        </Field>
-        <Field Name="CompanyEmail">
-          <DataField>CompanyEmail</DataField>
-        </Field>
-        <Field Name="CompanyHomePage">
-          <DataField>CompanyHomePage</DataField>
-        </Field>
-        <Field Name="DocumentTitle">
-          <DataField>DocumentTitle</DataField>
-        </Field>
-        <Field Name="DocNo">
-          <DataField>DocNo</DataField>
-        </Field>
-        <Field Name="HeaderReferenceLabel">
-          <DataField>HeaderReferenceLabel</DataField>
-        </Field>
-        <Field Name="HeaderReference">
-          <DataField>HeaderReference</DataField>
-        </Field>
-        <Field Name="ShipToCaption">
-          <DataField>ShipToCaption</DataField>
-        </Field>
-        <Field Name="DocDateLabel">
-          <DataField>DocDateLabel</DataField>
-        </Field>
-        <Field Name="DocDate">
-          <DataField>DocDate</DataField>
-        </Field>
-        <Field Name="DueDateLabel">
-          <DataField>DueDateLabel</DataField>
-        </Field>
-        <Field Name="DueDate">
-          <DataField>DueDate</DataField>
-        </Field>
-        <Field Name="PaymentTerms">
-          <DataField>PaymentTerms</DataField>
-        </Field>
-        <Field Name="ReferenceLabel">
-          <DataField>ReferenceLabel</DataField>
-        </Field>
-        <Field Name="Reference">
-          <DataField>Reference</DataField>
-        </Field>
-        <Field Name="BuyFromVendorAddress">
-          <DataField>BuyFromVendorAddress</DataField>
-        </Field>
-        <Field Name="BuyFromVendorCity">
-          <DataField>BuyFromVendorCity</DataField>
-        </Field>
-        <Field Name="BuyFromVendorPostCode">
-          <DataField>BuyFromVendorPostCode</DataField>
-        </Field>
-        <Field Name="BuyFromVendorCountry">
-          <DataField>BuyFromVendorCountry</DataField>
-        </Field>
-        <Field Name="BuyFromVendorContact">
-          <DataField>BuyFromVendorContact</DataField>
-        </Field>
-        <Field Name="BuyFromVendorPhone">
-          <DataField>BuyFromVendorPhone</DataField>
-        </Field>
-        <Field Name="BuyFromVendorEmail">
-          <DataField>BuyFromVendorEmail</DataField>
-        </Field>
-        <Field Name="ShipToAddress">
-          <DataField>ShipToAddress</DataField>
-        </Field>
-        <Field Name="ShipToAddress2">
-          <DataField>ShipToAddress2</DataField>
-        </Field>
-        <Field Name="ShipToCity">
-          <DataField>ShipToCity</DataField>
-        </Field>
-        <Field Name="ShipToPostCode">
-          <DataField>ShipToPostCode</DataField>
-        </Field>
-        <Field Name="ShipToCountry">
-          <DataField>ShipToCountry</DataField>
-        </Field>
-        <Field Name="ShipToContact">
-          <DataField>ShipToContact</DataField>
-        </Field>
-        <Field Name="ShipToPhone">
-          <DataField>ShipToPhone</DataField>
-        </Field>
-        <Field Name="ShipToEmail">
-          <DataField>ShipToEmail</DataField>
-        </Field>
-        <Field Name="LineNumber">
-          <DataField>LineNumber</DataField>
-        </Field>
-        <Field Name="LineNumberFormat">
-          <DataField>LineNumberFormat</DataField>
-        </Field>
-        <Field Name="ItemNo">
-          <DataField>ItemNo</DataField>
-        </Field>
-        <Field Name="Description">
-          <DataField>Description</DataField>
-        </Field>
-        <Field Name="Remarks">
-          <DataField>Remarks</DataField>
-        </Field>
-        <Field Name="HSCode">
-          <DataField>HSCode</DataField>
-        </Field>
-        <Field Name="Quantity">
-          <DataField>Quantity</DataField>
-        </Field>
-        <Field Name="QuantityFormat">
-          <DataField>QuantityFormat</DataField>
-        </Field>
-        <Field Name="UOM">
-          <DataField>UOM</DataField>
-        </Field>
-        <Field Name="PackingLineNo">
-          <DataField>PackingLineNo</DataField>
-        </Field>
-        <Field Name="PackingBoxNo">
-          <DataField>PackingBoxNo</DataField>
-        </Field>
-        <Field Name="PackingWeightKG">
-          <DataField>PackingWeightKG</DataField>
-        </Field>
-        <Field Name="PackingWeightKGFormat">
-          <DataField>PackingWeightKGFormat</DataField>
-        </Field>
-        <Field Name="PackingDimensions">
-          <DataField>PackingDimensions</DataField>
-        </Field>
-      </Fields>
-    </DataSet>
-  </DataSets>
   <ReportSections>
     <ReportSection>
       <Body>
@@ -207,6 +41,7 @@
                   <TablixCells>
                     <TablixCell>
                       <CellContents>
+                        <rd:Selected>true</rd:Selected>
                         <Rectangle Name="DocumentContent">
                           <ReportItems>
                             <Tablix Name="ShipmentLines">
@@ -578,7 +413,9 @@
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -679,7 +516,9 @@
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -711,7 +550,9 @@
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -743,7 +584,9 @@
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -1270,7 +1113,7 @@
                                 <Paragraph>
                                   <TextRuns>
                                     <TextRun>
-                                      <Value> ______________________________</Value>
+                                      <Value> _________________________________</Value>
                                       <Style>
                                         <FontSize>8pt</FontSize>
                                         <Color>#2d2d2d</Color>
@@ -1320,7 +1163,7 @@ Exxel Objects General Trading LLC</Value>
                               </Paragraphs>
                               <Top>4.1875in</Top>
                               <Left>3.25in</Left>
-                              <Height>0.7in</Height>
+                              <Height>1.01528in</Height>
                               <Width>3.79583in</Width>
                               <ZIndex>2</ZIndex>
                               <Style>
@@ -1568,7 +1411,9 @@ Exxel Objects General Trading LLC</Value>
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -1598,7 +1443,9 @@ Exxel Objects General Trading LLC</Value>
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -1628,7 +1475,9 @@ Exxel Objects General Trading LLC</Value>
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -1663,7 +1512,9 @@ Exxel Objects General Trading LLC</Value>
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -1693,7 +1544,9 @@ Exxel Objects General Trading LLC</Value>
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -1822,6 +1675,43 @@ Exxel Objects General Trading LLC</Value>
                               </Visibility>
                               <Style />
                             </Textbox>
+                            <Line Name="Line4">
+                              <Top>4.69666in</Top>
+                              <Left>3.27167in</Left>
+                              <Height>0in</Height>
+                              <Width>1.825in</Width>
+                              <ZIndex>11</ZIndex>
+                              <Style>
+                                <Border>
+                                  <Style>Solid</Style>
+                                </Border>
+                              </Style>
+                            </Line>
+                            <Line Name="Line5">
+                              <Top>4.955in</Top>
+                              <Left>3.23833in</Left>
+                              <Height>0in</Height>
+                              <Width>1.75833in</Width>
+                              <ZIndex>12</ZIndex>
+                              <Style>
+                                <Border>
+                                  <Style>Solid</Style>
+                                  <Width>0.25pt</Width>
+                                </Border>
+                                <TopBorder>
+                                  <Width>0.25pt</Width>
+                                </TopBorder>
+                                <BottomBorder>
+                                  <Width>0.25pt</Width>
+                                </BottomBorder>
+                                <LeftBorder>
+                                  <Width>0.25pt</Width>
+                                </LeftBorder>
+                                <RightBorder>
+                                  <Width>0.25pt</Width>
+                                </RightBorder>
+                              </Style>
+                            </Line>
                           </ReportItems>
                           <KeepTogether>true</KeepTogether>
                           <Style />
@@ -1856,7 +1746,6 @@ Exxel Objects General Trading LLC</Value>
             <PageBreak>
               <BreakLocation>End</BreakLocation>
             </PageBreak>
-            <Top>0in</Top>
             <Height>5.73889in</Height>
             <Width>7.25in</Width>
             <Style />
@@ -1877,8 +1766,8 @@ Exxel Objects General Trading LLC</Value>
               <Value>=First(Fields!CompanyPicture.Value, "DataSet_Result")</Value>
               <MIMEType>image/png</MIMEType>
               <Sizing>Fit</Sizing>
-              <Top>0.05in</Top>
-              <Left>0.2in</Left>
+              <Top>0.0125in</Top>
+              <Left>0.25in</Left>
               <Height>1in</Height>
               <Width>1.65in</Width>
               <Style>
@@ -1912,10 +1801,10 @@ Exxel Objects General Trading LLC</Value>
                   <Style />
                 </Paragraph>
               </Paragraphs>
-              <Top>1.1in</Top>
-              <Left>0.1875in</Left>
+              <Top>1.0625in</Top>
+              <Left>0.25in</Left>
               <Height>0.8in</Height>
-              <Width>3.04583in</Width>
+              <Width>3.03333in</Width>
               <ZIndex>1</ZIndex>
               <Style>
                 <FontSize>9pt</FontSize>
@@ -1932,7 +1821,7 @@ Exxel Objects General Trading LLC</Value>
                     <TextRun>
                       <Value>=Fields!DocumentTitle.Value</Value>
                       <Style>
-                        <FontSize>18pt</FontSize>
+                        <FontSize>20pt</FontSize>
                         <FontWeight>Bold</FontWeight>
                         <Color>MidnightBlue</Color>
                       </Style>
@@ -2065,6 +1954,11 @@ Exxel Objects General Trading LLC</Value>
                         <Color>#2d2d2d</Color>
                       </Style>
                     </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+                <Paragraph>
+                  <TextRuns>
                     <TextRun>
                       <Value>=ReportItems!ShipToAddressForHeader.Value</Value>
                       <Style>
@@ -2073,6 +1967,11 @@ Exxel Objects General Trading LLC</Value>
                         <Color>#2d2d2d</Color>
                       </Style>
                     </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+                <Paragraph>
+                  <TextRuns>
                     <TextRun>
                       <Value>=ReportItems!ShipToRemainingForHeader.Value</Value>
                       <Style>
@@ -2086,8 +1985,8 @@ Exxel Objects General Trading LLC</Value>
                 </Paragraph>
               </Paragraphs>
               <Top>1.925in</Top>
-              <Left>0.2in</Left>
-              <Height>1.09167in</Height>
+              <Left>0.25in</Left>
+              <Height>1.02223in</Height>
               <Width>3.03333in</Width>
               <ZIndex>4</ZIndex>
               <Style>
@@ -2119,7 +2018,6 @@ Exxel Objects General Trading LLC</Value>
                   <Style />
                 </Paragraph>
               </Paragraphs>
-              <Top>0in</Top>
               <Left>0.075in</Left>
               <Height>0.62in</Height>
               <Width>2.025in</Width>
@@ -2195,12 +2093,6 @@ Exxel Objects General Trading LLC</Value>
       </Page>
     </ReportSection>
   </ReportSections>
-  <ReportParametersLayout>
-    <GridLayoutDefinition>
-      <NumberOfColumns>4</NumberOfColumns>
-      <NumberOfRows>2</NumberOfRows>
-    </GridLayoutDefinition>
-  </ReportParametersLayout>
   <EmbeddedImages>
     <EmbeddedImage Name="ISOCertification">
       <MIMEType>image/png</MIMEType>
@@ -2279,4 +2171,170 @@ zvjNG5GQEC/B3x07tmLHTm1s386xpXkkPGeZjy+yHL2ffozWl6O3fdH99GO0vhy936t2jOhtW1uO3k8/
   </EmbeddedImages>
   <Language>en-US</Language>
   <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompanyPicture">
+          <DataField>CompanyPicture</DataField>
+        </Field>
+        <Field Name="CompanyName">
+          <DataField>CompanyName</DataField>
+        </Field>
+        <Field Name="CompanyAddress">
+          <DataField>CompanyAddress</DataField>
+        </Field>
+        <Field Name="CompanyAddress2">
+          <DataField>CompanyAddress2</DataField>
+        </Field>
+        <Field Name="CompanyCity">
+          <DataField>CompanyCity</DataField>
+        </Field>
+        <Field Name="CompanyPostCode">
+          <DataField>CompanyPostCode</DataField>
+        </Field>
+        <Field Name="CompanyCountry">
+          <DataField>CompanyCountry</DataField>
+        </Field>
+        <Field Name="CompanyVATNo">
+          <DataField>CompanyVATNo</DataField>
+        </Field>
+        <Field Name="CompanyPhone">
+          <DataField>CompanyPhone</DataField>
+        </Field>
+        <Field Name="CompanyEmail">
+          <DataField>CompanyEmail</DataField>
+        </Field>
+        <Field Name="CompanyHomePage">
+          <DataField>CompanyHomePage</DataField>
+        </Field>
+        <Field Name="DocumentTitle">
+          <DataField>DocumentTitle</DataField>
+        </Field>
+        <Field Name="DocNo">
+          <DataField>DocNo</DataField>
+        </Field>
+        <Field Name="HeaderReferenceLabel">
+          <DataField>HeaderReferenceLabel</DataField>
+        </Field>
+        <Field Name="HeaderReference">
+          <DataField>HeaderReference</DataField>
+        </Field>
+        <Field Name="ShipToCaption">
+          <DataField>ShipToCaption</DataField>
+        </Field>
+        <Field Name="DocDateLabel">
+          <DataField>DocDateLabel</DataField>
+        </Field>
+        <Field Name="DocDate">
+          <DataField>DocDate</DataField>
+        </Field>
+        <Field Name="DueDateLabel">
+          <DataField>DueDateLabel</DataField>
+        </Field>
+        <Field Name="DueDate">
+          <DataField>DueDate</DataField>
+        </Field>
+        <Field Name="PaymentTerms">
+          <DataField>PaymentTerms</DataField>
+        </Field>
+        <Field Name="ReferenceLabel">
+          <DataField>ReferenceLabel</DataField>
+        </Field>
+        <Field Name="Reference">
+          <DataField>Reference</DataField>
+        </Field>
+        <Field Name="BuyFromVendorAddress">
+          <DataField>BuyFromVendorAddress</DataField>
+        </Field>
+        <Field Name="BuyFromVendorCity">
+          <DataField>BuyFromVendorCity</DataField>
+        </Field>
+        <Field Name="BuyFromVendorPostCode">
+          <DataField>BuyFromVendorPostCode</DataField>
+        </Field>
+        <Field Name="BuyFromVendorCountry">
+          <DataField>BuyFromVendorCountry</DataField>
+        </Field>
+        <Field Name="BuyFromVendorContact">
+          <DataField>BuyFromVendorContact</DataField>
+        </Field>
+        <Field Name="BuyFromVendorPhone">
+          <DataField>BuyFromVendorPhone</DataField>
+        </Field>
+        <Field Name="BuyFromVendorEmail">
+          <DataField>BuyFromVendorEmail</DataField>
+        </Field>
+        <Field Name="ShipToAddress">
+          <DataField>ShipToAddress</DataField>
+        </Field>
+        <Field Name="ShipToAddress2">
+          <DataField>ShipToAddress2</DataField>
+        </Field>
+        <Field Name="ShipToCity">
+          <DataField>ShipToCity</DataField>
+        </Field>
+        <Field Name="ShipToPostCode">
+          <DataField>ShipToPostCode</DataField>
+        </Field>
+        <Field Name="ShipToCountry">
+          <DataField>ShipToCountry</DataField>
+        </Field>
+        <Field Name="ShipToContact">
+          <DataField>ShipToContact</DataField>
+        </Field>
+        <Field Name="ShipToPhone">
+          <DataField>ShipToPhone</DataField>
+        </Field>
+        <Field Name="ShipToEmail">
+          <DataField>ShipToEmail</DataField>
+        </Field>
+        <Field Name="LineNumber">
+          <DataField>LineNumber</DataField>
+        </Field>
+        <Field Name="LineNumberFormat">
+          <DataField>LineNumberFormat</DataField>
+        </Field>
+        <Field Name="ItemNo">
+          <DataField>ItemNo</DataField>
+        </Field>
+        <Field Name="Description">
+          <DataField>Description</DataField>
+        </Field>
+        <Field Name="Remarks">
+          <DataField>Remarks</DataField>
+        </Field>
+        <Field Name="HSCode">
+          <DataField>HSCode</DataField>
+        </Field>
+        <Field Name="Quantity">
+          <DataField>Quantity</DataField>
+        </Field>
+        <Field Name="QuantityFormat">
+          <DataField>QuantityFormat</DataField>
+        </Field>
+        <Field Name="UOM">
+          <DataField>UOM</DataField>
+        </Field>
+        <Field Name="PackingLineNo">
+          <DataField>PackingLineNo</DataField>
+        </Field>
+        <Field Name="PackingBoxNo">
+          <DataField>PackingBoxNo</DataField>
+        </Field>
+        <Field Name="PackingWeightKG">
+          <DataField>PackingWeightKG</DataField>
+        </Field>
+        <Field Name="PackingWeightKGFormat">
+          <DataField>PackingWeightKGFormat</DataField>
+        </Field>
+        <Field Name="PackingDimensions">
+          <DataField>PackingDimensions</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
 </Report>

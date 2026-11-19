@@ -11,7 +11,7 @@
       <am:Name>MSRB</am:Name>
       <am:Version>15.1.30001.02</am:Version>
     </am:UpdatedBy>
-    <am:LastModifiedTimestamp>2026-11-12T20:14:53.7465346Z</am:LastModifiedTimestamp>
+    <am:LastModifiedTimestamp>2026-11-18T00:56:05.8736869Z</am:LastModifiedTimestamp>
   </am:AuthoringMetadata>
   <AutoRefresh>0</AutoRefresh>
   <DataSources>
@@ -55,9 +55,9 @@
                                   <Style />
                                 </Paragraph>
                               </Paragraphs>
-                              <Top>0.05in</Top>
+                              <Top>0.00833in</Top>
                               <Left>0.1in</Left>
-                              <Height>0.1in</Height>
+                              <Height>0.05139in</Height>
                               <Width>0.3in</Width>
                               <Visibility>
                                 <Hidden>true</Hidden>
@@ -76,9 +76,9 @@
                                   <Style />
                                 </Paragraph>
                               </Paragraphs>
-                              <Top>0.05in</Top>
+                              <Top>0.00833in</Top>
                               <Left>0.5in</Left>
-                              <Height>0.1in</Height>
+                              <Height>0.05139in</Height>
                               <Width>0.3in</Width>
                               <ZIndex>1</ZIndex>
                               <Visibility>
@@ -98,9 +98,9 @@
                                   <Style />
                                 </Paragraph>
                               </Paragraphs>
-                              <Top>0.05in</Top>
+                              <Top>0.00833in</Top>
                               <Left>0.9in</Left>
-                              <Height>0.1in</Height>
+                              <Height>0.05139in</Height>
                               <Width>0.3in</Width>
                               <ZIndex>2</ZIndex>
                               <Visibility>
@@ -120,9 +120,9 @@
                                   <Style />
                                 </Paragraph>
                               </Paragraphs>
-                              <Top>0.05in</Top>
+                              <Top>0.01667in</Top>
                               <Left>1.7in</Left>
-                              <Height>0.1in</Height>
+                              <Height>0.05139in</Height>
                               <Width>0.3in</Width>
                               <ZIndex>3</ZIndex>
                               <Visibility>
@@ -442,7 +442,9 @@
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -543,7 +545,9 @@
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -575,7 +579,9 @@
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -763,7 +769,9 @@
                                                     </Style>
                                                   </TextRun>
                                                 </TextRuns>
-                                                <Style />
+                                                <Style>
+                                                  <TextAlign>Center</TextAlign>
+                                                </Style>
                                               </Paragraph>
                                             </Paragraphs>
                                             <Style>
@@ -852,7 +860,7 @@
                                 </TablixMembers>
                               </TablixRowHierarchy>
                               <DataSetName>DataSet_Result</DataSetName>
-                              <Top>0.25in</Top>
+                              <Top>0.0125in</Top>
                               <Height>0.9in</Height>
                               <Width>7.25in</Width>
                               <ZIndex>4</ZIndex>
@@ -1030,9 +1038,9 @@ Exxel Objects General Trading LLC</Value>
                                   <Style />
                                 </Paragraph>
                               </Paragraphs>
-                              <Top>3.14167in</Top>
+                              <Top>2.825in</Top>
                               <Left>3.4875in</Left>
-                              <Height>1.13055in</Height>
+                              <Height>1.42222in</Height>
                               <Width>3.04583in</Width>
                               <ZIndex>6</ZIndex>
                               <Style>
@@ -1041,6 +1049,25 @@ Exxel Objects General Trading LLC</Value>
                                 <PaddingLeft>2pt</PaddingLeft>
                               </Style>
                             </Textbox>
+                            <Image Name="CompanySignature">
+                              <Source>Database</Source>
+                              <Value>=First(Fields!CompanySignature.Value, "DataSet_Result")</Value>
+                              <MIMEType>image/png</MIMEType>
+                              <Sizing>FitProportional</Sizing>
+                              <Top>2.42in</Top>
+                              <Left>3.52in</Left>
+                              <Height>0.38in</Height>
+                              <Width>2.3in</Width>
+                              <ZIndex>5</ZIndex>
+                              <Visibility>
+                                <Hidden>=Not First(Fields!IsReleased.Value, "DataSet_Result")</Hidden>
+                              </Visibility>
+                              <Style>
+                                <Border>
+                                  <Style>None</Style>
+                                </Border>
+                              </Style>
+                            </Image>
                             <Textbox Name="SellToAddressForHeader">
                               <Paragraphs>
                                 <Paragraph>
@@ -1053,9 +1080,9 @@ Exxel Objects General Trading LLC</Value>
                                   <Style />
                                 </Paragraph>
                               </Paragraphs>
-                              <Top>0.05in</Top>
+                              <Top>0.025in</Top>
                               <Left>2.125in</Left>
-                              <Height>0.1in</Height>
+                              <Height>0.05139in</Height>
                               <Width>0.3in</Width>
                               <ZIndex>7</ZIndex>
                               <Visibility>
@@ -1081,9 +1108,9 @@ vbCrLf &amp; "Email: " &amp; Fields!SellToEmail.Value</Value>
                                   <Style />
                                 </Paragraph>
                               </Paragraphs>
-                              <Top>0.05in</Top>
+                              <Top>0.00833in</Top>
                               <Left>1.3in</Left>
-                              <Height>0.1in</Height>
+                              <Height>0.05139in</Height>
                               <Width>0.3in</Width>
                               <ZIndex>8</ZIndex>
                               <Visibility>
@@ -1092,39 +1119,78 @@ vbCrLf &amp; "Email: " &amp; Fields!SellToEmail.Value</Value>
                               <Style />
                             </Textbox>
                             <Line Name="Line1">
-                              <Top>3.65083in</Top>
-                              <Left>3.52167in</Left>
+                              <Top>3.32583in</Top>
+                              <Left>3.50917in</Left>
                               <Height>0in</Height>
                               <Width>1.85333in</Width>
                               <ZIndex>9</ZIndex>
                               <Style>
                                 <Border>
                                   <Style>Solid</Style>
+                                  <Width>0.25pt</Width>
                                 </Border>
+                                <TopBorder>
+                                  <Width>0.25pt</Width>
+                                </TopBorder>
+                                <BottomBorder>
+                                  <Width>0.25pt</Width>
+                                </BottomBorder>
+                                <LeftBorder>
+                                  <Width>0.25pt</Width>
+                                </LeftBorder>
+                                <RightBorder>
+                                  <Width>0.25pt</Width>
+                                </RightBorder>
                               </Style>
                             </Line>
                             <Line Name="Line2">
-                              <Top>3.93417in</Top>
-                              <Left>3.52167in</Left>
+                              <Top>3.58417in</Top>
+                              <Left>3.50917in</Left>
                               <Height>0in</Height>
                               <Width>1.71667in</Width>
                               <ZIndex>10</ZIndex>
                               <Style>
                                 <Border>
                                   <Style>Solid</Style>
+                                  <Width>0.25pt</Width>
                                 </Border>
+                                <TopBorder>
+                                  <Width>0.25pt</Width>
+                                </TopBorder>
+                                <BottomBorder>
+                                  <Width>0.25pt</Width>
+                                </BottomBorder>
+                                <LeftBorder>
+                                  <Width>0.25pt</Width>
+                                </LeftBorder>
+                                <RightBorder>
+                                  <Width>0.25pt</Width>
+                                </RightBorder>
                               </Style>
                             </Line>
                             <Line Name="Line3">
-                              <Top>3.27583in</Top>
-                              <Left>3.51333in</Left>
+                              <Top>2.88833in</Top>
+                              <Left>3.50083in</Left>
                               <Height>0in</Height>
                               <Width>2.66167in</Width>
                               <ZIndex>11</ZIndex>
                               <Style>
                                 <Border>
                                   <Style>Solid</Style>
+                                  <Width>0.25pt</Width>
                                 </Border>
+                                <TopBorder>
+                                  <Width>0.25pt</Width>
+                                </TopBorder>
+                                <BottomBorder>
+                                  <Width>0.25pt</Width>
+                                </BottomBorder>
+                                <LeftBorder>
+                                  <Width>0.25pt</Width>
+                                </LeftBorder>
+                                <RightBorder>
+                                  <Width>0.25pt</Width>
+                                </RightBorder>
                               </Style>
                             </Line>
                           </ReportItems>
@@ -1173,7 +1239,7 @@ vbCrLf &amp; "Email: " &amp; Fields!SellToEmail.Value</Value>
       <Width>7.2625in</Width>
       <Page>
         <PageHeader>
-          <Height>3.05833in</Height>
+          <Height>2.91666in</Height>
           <PrintOnFirstPage>true</PrintOnFirstPage>
           <PrintOnLastPage>true</PrintOnLastPage>
           <ReportItems>
@@ -1280,10 +1346,10 @@ vbCrLf &amp; "Email: " &amp; Fields!SellToEmail.Value</Value>
                   <Style />
                 </Paragraph>
               </Paragraphs>
-              <Top>1.075in</Top>
-              <Left>3.9625in</Left>
-              <Height>0.88333in</Height>
-              <Width>2in</Width>
+              <Top>1.0625in</Top>
+              <Left>4.3375in</Left>
+              <Height>0.94166in</Height>
+              <Width>2.20833in</Width>
               <ZIndex>1</ZIndex>
               <Style>
                 <FontSize>9pt</FontSize>
@@ -1326,7 +1392,7 @@ vbCrLf &amp; "Email: " &amp; Fields!SellToEmail.Value</Value>
               </Paragraphs>
               <Top>1.925in</Top>
               <Left>0.25in</Left>
-              <Height>1.09167in</Height>
+              <Height>0.94167in</Height>
               <Width>3.03333in</Width>
               <ZIndex>2</ZIndex>
               <Style>
@@ -1380,7 +1446,7 @@ vbCrLf &amp; "Email: " &amp; Fields!SellToEmail.Value</Value>
                     <TextRun>
                       <Value>=Fields!DocumentTitle.Value</Value>
                       <Style>
-                        <FontSize>18pt</FontSize>
+                        <FontSize>20pt</FontSize>
                         <FontWeight>Bold</FontWeight>
                         <Color>MidnightBlue</Color>
                       </Style>
@@ -1586,6 +1652,12 @@ zvjNG5GQEC/B3x07tmLHTm1s386xpXkkPGeZjy+yHL2ffozWl6O3fdH99GO0vhy936t2jOhtW1uO3k8/
       <Fields>
         <Field Name="CompanyPicture">
           <DataField>CompanyPicture</DataField>
+        </Field>
+        <Field Name="CompanySignature">
+          <DataField>CompanySignature</DataField>
+        </Field>
+        <Field Name="IsReleased">
+          <DataField>IsReleased</DataField>
         </Field>
         <Field Name="CompanyName">
           <DataField>CompanyName</DataField>
