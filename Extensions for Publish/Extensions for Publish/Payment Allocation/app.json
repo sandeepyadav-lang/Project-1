@@ -1,0 +1,47 @@
+{
+  "id": "14343126-348c-4cd4-b88a-3aa73b7f2d58",
+  "name": "Payment Allocation",
+  "publisher": "BEMEA",
+  "version": "1.0.0.1",
+  "brief": "DAT-BEMEA",
+  "description": "Copyright © Business Experts MEA LLC - All rights reserved.",
+  "privacyStatement": "https://www.bemea.com/privacy-policy/",
+  "EULA": "https://www.bemea.com/",
+  "help": "https://www.bemea.com/contact-us/",
+  "url": "https://www.bemea.com/",
+  "logo": "./Src/BEG.png",
+  "dependencies": 
+  [
+     {
+     "id": "842700b2-1acd-4526-a8d2-0d0fee7c8b92",
+   "name": "DAT-Bemea",
+  "publisher": "Bemea",
+  "version": "1.0.0.11"
+    },
+     {
+     "id": "cc11c22e-5ca3-423f-8804-88cac6d91983",
+   "name": "Dynamics BC Excel Reports",
+  "publisher": "Microsoft",
+  "version": "26.2.34746.35601"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "25.0.0.0",
+  "idRanges": [
+    {
+      "from": 50200,
+      "to": 50299
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false,
+    "applyToDevExtension":  true
+  },
+  "runtime": "14.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
